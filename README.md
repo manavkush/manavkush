@@ -4,7 +4,7 @@
 
 ### 👨🏻‍💻 &nbsp;About Me
 
-💡 &nbsp;I'm a Software Engineer at Zepto.\
+💡 &nbsp;I'm a Software Engineer at Gitlab. Previously worked at Zepto as an SDE 2.\
 🎓 &nbsp;I'm a CS grad from IIT Dharwad.\
 👨🏻‍💻 &nbsp;Recently made a home server for my own personal cloud storage.\
 🌐 &nbsp; Checkout my portfolio [Here](https://manavkush-portfolio.vercel.app/) \
